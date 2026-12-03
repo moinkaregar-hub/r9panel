@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "records": [],
+  "policy": "An ISP DNS record is publishable as verified only with a primary source and a successful validation. ASN identity alone does not establish DNS resolver ownership."
+}
